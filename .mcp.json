@@ -1,0 +1,22 @@
+{
+  "//": "專案層 MCP 設定。用 Claude Code 打開這個資料夾時會問你是否啟用；啟用後輸入 /mcp 應該看到 chrome-devtools。它讓 AI 能自己打開 http://localhost:5180、操作遊戲、讀 console、截圖。用 node 包一層、再透過系統命令列執行 npx，是為了 Windows（npx 是 .cmd 批次檔）和 Mac／Linux 都能啟動。memory 是官方的 Memory MCP（知識圖譜記憶），記憶存在各自家目錄的 gyoza-wood-memory.jsonl，不放進專案。",
+  "mcpServers": {
+    "chrome-devtools": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('child_process').spawn('npx',['-y','chrome-devtools-mcp@latest'],{stdio:'inherit',shell:true}).on('exit',c=>process.exit(c??1))"
+      ]
+    },
+    "memory": {
+      "command": "node",
+      "args": [
+        "-e",
+        "require('child_process').spawn('npx',['-y','@modelcontextprotocol/server-memory@latest'],{stdio:'inherit',shell:true}).on('exit',c=>process.exit(c??1))"
+      ],
+      "env": {
+        "MEMORY_FILE_PATH": "~/gyoza-wood-memory.jsonl"
+      }
+    }
+  }
+}

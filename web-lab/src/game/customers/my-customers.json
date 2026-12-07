@@ -1,0 +1,50 @@
+[
+  {
+    "name": "趕課的小宇",
+    "intro": "大二生，十分鐘後要上課",
+    "budget": 70,
+    "wants": ["招牌鍋貼", "豆漿"],
+    "hates": null,
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "好香！邊走邊吃剛好",
+      "hated_on_menu": "……",
+      "not_on_menu": "沒有招牌鍋貼喔？",
+      "sold_out": "賣完了！要遲到了啦",
+      "too_expensive": "學生預算付不起…"
+    }
+  },
+  {
+    "name": "加班的阿哲",
+    "intro": "樓上公司的工程師",
+    "budget": 110,
+    "wants": ["韭菜鍋貼", "紅茶"],
+    "hates": "酸辣湯",
+    "days": [1, 2, 3, 4, 5],
+    "count": 8,
+    "lines": {
+      "bought": "今晚加班有力氣了",
+      "hated_on_menu": "有酸辣湯，聞到就怕",
+      "not_on_menu": "沒有韭菜的，好可惜",
+      "sold_out": "又被搶光了…",
+      "too_expensive": "這價錢我要想一下"
+    }
+  },
+  {
+    "name": "健身的小美",
+    "intro": "練完腿日來補充熱量",
+    "budget": 90,
+    "wants": ["玉米鍋貼"],
+    "hates": "豆漿",
+    "days": [1, 2, 3, 4, 5],
+    "count": 6,
+    "lines": {
+      "bought": "蛋白質加澱粉，完美",
+      "hated_on_menu": "有豆漿？我對黃豆過敏",
+      "not_on_menu": "今天沒玉米鍋貼啊",
+      "sold_out": "練完腿還撲空，好慘",
+      "too_expensive": "超出我的飲食預算了"
+    }
+  }
+]
